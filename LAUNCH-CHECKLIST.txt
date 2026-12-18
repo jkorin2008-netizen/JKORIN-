@@ -1,0 +1,11 @@
+J.KORIN WEBSITE — LAUNCH CHECKLIST
+
+[ ] Confirm the original logo file is approved (kept unchanged).
+[ ] Verify 8,400 MT/year, 700+ splitting machines and 5 direct split warping machines.
+[ ] Confirm current product families, product details, certifications and exact specifications.
+[ ] Add approved factory, machinery, laboratory and quality certification photographs.
+[ ] Confirm India-market number +91 99138 16161 is WhatsApp-enabled and approved for the website.
+[ ] Activate FormSubmit for info@jkorin.com and test both Contact and Careers forms.
+[ ] Add the approved company/product catalogue PDF and connect a real download button.
+[ ] Review all content with J.Korin management before replacing the live website.
+[ ] Test mobile menu, all internal links, forms, WhatsApp, map and SEO sitemap.
